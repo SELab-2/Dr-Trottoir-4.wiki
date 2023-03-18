@@ -34,7 +34,7 @@ docker exec -it <CONTAINER_ID> psql -U django -d postgres -c "CREATE DATABASE dr
 ### Step 3: Migrate database
 
 ```bash
-../migrations.sh
+./migrations.sh
 ```
 
 ## Testing the flow
