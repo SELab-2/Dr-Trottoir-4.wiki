@@ -62,22 +62,8 @@ On this page you can add/remove users, regions, ...
 When you surf to http://localhost:2002/users, you shouldn't be able to see all the users (401 Unauthorized).
 Now we'll create a user.
 
-Before we can test the 'production' workflow, you should adapt the code temporarily and set `DEBUG = False`. This is
-needed
-because e-mail verification is set `'optional'` in development and only in production it is set to `'mandatory'`.
-
 - Get a temporary e-mail box on this website: https://temp-mail.org/
 - Use this e-mail on the following page: http://localhost:2002/authentication/signup
-    - You don't need to add a username, since we don't use that.
-    - You should receive an e-mail in the mailbox once you've hit `POST`
-    - Before verifying with the link, try to log in with the email and password on this
-      page: http://localhost:2002/authentication/login
-        - This shouldn't work, since you haven't verified yet.
-        - Now continue with verification
-    - The e-mail link is not a valid one, since the port isn't in it. This will be correct once we are in production.
-    - Use the link but add the port `:2002` in the domain.
-    - You can now see the verification, by adding the key (part after /account-confirm-email/) in the key input field,
-      you will see the verification status
 - Login on the following page with your created account: http://localhost:2002/authentication/login/
 - You should have received an access token and a refresh token.
     - For security reasons we store the tokens in `HTTP-Only` cookies.
