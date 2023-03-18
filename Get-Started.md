@@ -1,5 +1,3 @@
-# How to get started
-
 The software stack of this project is as follows:
 
 * Database: [PostgreSQL](https://www.postgresql.org/)
