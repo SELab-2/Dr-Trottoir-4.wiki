@@ -75,12 +75,12 @@ We also might decide to not use this option at all and always run with docker-co
 `python manage.py migrate`
 
 Finally, running the backend code can be done by typing:
-`python manage.py runserver` in [backend](../backend).
+`python manage.py runserver` in [backend](https://github.com/SELab-2/Dr-Trottoir-4/tree/develop/backend).
 
 `sudo systemctl stop postgresql` (optionally)
 
 ### Run only frontend code
 
-Run `npm start` in the directory [frontend](../frontend). But of course, if the backend is not attached, you won't see any
+Run `npm start` in the directory [frontend](https://github.com/SELab-2/Dr-Trottoir-4/tree/develop/frontend). But of course, if the backend is not attached, you won't see any
 data visualized.
 
