@@ -64,6 +64,7 @@ Now we'll create a user.
 
 - Get a temporary e-mail box on this website: https://temp-mail.org/
 - Use this e-mail on the following page: http://localhost:2002/authentication/signup
+    - We don't use usernames so you can leave that blank
 - Login on the following page with your created account: http://localhost:2002/authentication/login/
 - You should have received an access token and a refresh token.
     - For security reasons we store the tokens in `HTTP-Only` cookies.
