@@ -126,7 +126,7 @@ docker-compose exec backend python manage.py loaddata <fixturename>
 ```
 
 ### Our example fixture
-The example fixture we have provided will serve as a good initial batch of data for testing purposes. 
+The example fixture we have provided ([datadump.json](https://github.com/SELab-2/Dr-Trottoir-4/blob/develop/backend/datadump.json)) will serve as a good initial batch of data for testing purposes. 
 Please note that not all tables have been filled; below is a list of those that have been filled:
 <ul>
     <li>Building on tours</li>
