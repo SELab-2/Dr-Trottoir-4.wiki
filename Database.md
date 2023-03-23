@@ -112,6 +112,12 @@ and
 docker exec -it <CONTAINER_ID> psql -U django -d postgres -c "CREATE DATABASE drtrottoir;"   
 ```
 
+#### Step 3: Migrate database
+
+```bash
+../migrations.sh
+```
+
 ### Loading the fixture
 To load the data in the database, use the command:
 
