@@ -71,8 +71,6 @@ This needs to be added to the operations list inside the migration class and the
 docker-compose exec backend python manage.py migrate
 ```
 
-An example of a data migration file is [0002_auto_20230227_1453.py](../backend/base/migrations/0002_auto_20230227_1453.py).
-
 ## Fixtures
 **Fixtures** in django are another useful way to dump data and add the data to our database, and they are our preferred
 method. An example of a fixtures file is [datadump.json](https://github.com/SELab-2/Dr-Trottoir-4/blob/develop/backend/datadump.json).
