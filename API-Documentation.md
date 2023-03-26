@@ -43,7 +43,7 @@ class AllUsersView(APIView):
 
 Before adding [@extend_schema](https://drf-spectacular.readthedocs.io/en/latest/drf_spectacular.html#drf_spectacular.utils.extend_schema),
 the automatically generated documentation looks like this:
-![user_before_extend](./img/user_before_extend.jpg)
+![user_before_extend](https://github.com/SELab-2/Dr-Trottoir-4/blob/develop/docs/img/user_before_extend.jpg)
 
 Since the request from the example is a `GET` request, automatically generating the 200 response code is not an issue,
 however, it's still missing the 400 response code. To fix this, use [@extend_schema](https://drf-spectacular.readthedocs.io/en/latest/drf_spectacular.html#drf_spectacular.utils.extend_schema)
@@ -52,7 +52,7 @@ default documentation. The most common fields you'll need are also used in the e
 for the 200 response code has already been generated without [@extend_schema](https://drf-spectacular.readthedocs.io/en/latest/drf_spectacular.html#drf_spectacular.utils.extend_schema),
 we'll still need to respecify it since using the `responses` field will override all old responses. The documentation for `/user/all` now looks like this:
 
-![user_after_extend](./img/user_after_extend.jpg)
+![user_after_extend](https://github.com/SELab-2/Dr-Trottoir-4/blob/develop/docs/img/user_after_extend.jpg)
 
 Now note how we set `serializer_class = UserSerializer` without ever using `serializer_class`. This is there to help drf-spectacular
 parse our code, so don't forget to include this is in every view with the right serializer! If you want to make sure you did everything correctly,
