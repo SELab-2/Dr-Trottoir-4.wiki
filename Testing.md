@@ -1,4 +1,4 @@
-#Backend testing
+# Backend testing
 The tests for the backend for each route are seperated per route in their respective folders. \
 Each route can be tested with the following command:
 ```bash
