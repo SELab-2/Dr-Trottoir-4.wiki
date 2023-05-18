@@ -64,7 +64,7 @@ For another (bigger) example, click [here](https://github.com/tfranzel/drf-spect
 
 ## The schema
 It's also possible to generate a general `schema.yml` file which will contain the documentation in a format that can be 
-exported to other use cases. There are two ways to do this. The first one is just to head over to http://localhost/api/docs/.
+exported to other use cases. There are two ways to do this. The first one is just to head over to http://localhost/documentation/.
 This will automatically download the `schema.yml` file. The second one is to run the following command:
 ```bash
 docker-compose exec backend python manage.py spectacular --file schema.yml
