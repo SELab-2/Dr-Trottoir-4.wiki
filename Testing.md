@@ -16,3 +16,12 @@ OK
 Destroying test database for alias 'default'...
 ```
 If somehow, there are mentions of errors or failures, check if your docker instances are built with the latest files and if the database is up-to-date with the latest migrations and data from the dump.
+
+# Frontend testing
+The tests for the frontend are located in `frontend/__tests__` and are written with the [jest](https://jestjs.io/) framework. 
+
+You can either run the tests all at once in the frontend docker using the following command:
+```bash
+docker-compose exec frontend npm test 
+```
+or run them individually in using your IDE. 
