@@ -147,7 +147,7 @@ The names of these users have been chosen to make it easier to recognize what ro
 Additionally, male names indicate that the user's region is set to `Gent`, whereas female names indicate that a user's
 region is set to `Antwerpen`.
 
-To make logging into the [admin](http://localhost/api/adminn) page easier with these users, there is also an admin/superuser whose email address is set
+To make logging into the [admin](http://localhost:2002/admin/) page easier with these users, there is also an admin/superuser whose email address is set
 to `admin@test.com`.
 
 
