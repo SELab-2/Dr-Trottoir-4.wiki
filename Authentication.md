@@ -20,7 +20,7 @@ On this page you can add/remove users, regions, ...
 
 ### Step 3: Test login/logout/... in backend
 
-When you surf to http://localhost:2002/users, you shouldn't be able to see all the users (401 Unauthorized).
+When you surf to http://localhost:2002/user/all/, you shouldn't be able to see all the users (401 Unauthorized).
 Now we'll create a user.
 
 - Get a temporary e-mail box on this website: https://temp-mail.org/
@@ -31,7 +31,7 @@ Now we'll create a user.
     - For security reasons we store the tokens in `HTTP-Only` cookies.
     - You can check them out if you `inspect` the page (dev, go to `application` and check out the
       cookies `auth-refresh-token` and `auth-access-token`
-- Because you are authorized, you should see a list of users here: http://localhost:2002/users/
+- Because you are authorized, you should see a list of users here: http://localhost:2002/user/all/
 - Try resetting your password of your newly created account
     - Surf to: http://localhost:2002/authentication/password/reset/
     - Fill in your e-mail
