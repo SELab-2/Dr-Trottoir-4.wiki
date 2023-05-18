@@ -11,7 +11,7 @@ docker-compose exec backend python manage.py createsuperuser
 You will be prompted with several questions. Feel free to play around.
 By convention, we will always use an `@test.com` email address for test accounts. Be sure to remember your password!
 
-![create superuser](./docs/img/create_superuser.png)
+![create superuser](https://github.com/SELab-2/Dr-Trottoir-4/blob/main/docs/img/create_superuser.png)
 
 ### Step 2: Admin page
 
