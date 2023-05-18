@@ -191,7 +191,7 @@ drtrottoir=# \dt
 ```
 
 ### Viewing the data on the admin page
-Alternatively, you can head over to the [admin page](http://localhost/api/admin) to get a GUI to view the contents of the
+Alternatively, you can head over to the [admin page](http://localhost:2002/admin/) to get a GUI to view the contents of the
 database. You can also easily add, remove and edit entries on the admin page without having to write any SQL code. Just
 make sure you have a superuser to login to the admin page. You can do this by either running the following command:
 ```bash
