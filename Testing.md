@@ -26,4 +26,4 @@ docker-compose exec frontend npm test
 ```
 or run them individually in using your IDE. 
 
-When writing tests, please make sure to use the `.test.tsx` file extension, otherwise jest will not be able to find them.
+When writing tests, please make sure to use the `.test.tsx` file extension, otherwise jest might not be able to find them.
